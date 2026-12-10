@@ -55,7 +55,7 @@ To run this project locally, follow these simple steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Youssef-Atef-20/Portfolio4.git
+   git clone https://github.com/Youssef-Atef-20/Portfolio.git
    ```
 
 2. **Open the project folder:**
@@ -66,14 +66,9 @@ To run this project locally, follow these simple steps:
 3. **Run the project:**
    Simply open the `index.html` file in any modern web browser or use a live server extension (like VS Code Live Server).
 
----
 
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 🤝 Connect with Me
 * **LinkedIn:** [linkedin.com/in/youssefatef20](https://www.linkedin.com/in/youssefatef20)
 * **WhatsApp:** [Message Me](https://wa.me/qr/VZCPTO7S4LQMH1)
-* **Email:** [hh3928850@gmail.com](mailto:hh3928850@gmail.com)
+* **Email:** [youssef.atef.amer04@gmail.com](mailto:youssef.atef.amer04@gmail.com)
