@@ -9,13 +9,13 @@
     <changefreq>daily</changefreq>
     <priority>1.0000</priority>
     <image:image>
-      <image:loc>https://youssef-atef-portfolio.vercel.app/Youssef-Atef-Picture.webp</image:loc>
+      <image:loc>https://youssef-atef-portfolio.vercel.app/images/Youssef-Atef-Picture.webp</image:loc>
       <image:title>Youssef Atef - Front End React Developer</image:title>
       <image:caption>Youssef Atef Portrait - Front End React Developer</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://youssef-atef-portfolio.vercel.app/Youssef%20Atef%20Frontend%20React%20Developer%20Cv-1.pdf</loc>
+    <loc>https://youssef-atef-portfolio.vercel.app/Youssef%20Atef%20React%20Frontend%20Developer%20CV.pdf</loc>
     <lastmod>2026-10-29T10:55:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8000</priority>

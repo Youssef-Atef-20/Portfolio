@@ -21,6 +21,18 @@
         }
       ],
       "destination": "/api/index"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/icon/favicon.ico"
+    },
+    {
+      "source": "/site.webmanifest",
+      "destination": "/icon/site.webmanifest"
+    },
+    {
+      "source": "/Youssef-Atef-Picture.webp",
+      "destination": "/images/Youssef-Atef-Picture.webp"
     }
   ],
   "headers": [

@@ -8,7 +8,7 @@
 - **LinkedIn**: [linkedin.com/in/youssefatef20](https://www.linkedin.com/in/youssefatef20)
 - **GitHub**: [github.com/Youssef-Atef-20](https://github.com/Youssef-Atef-20)
 - **Portfolio Website**: [https://youssef-atef-portfolio.vercel.app](https://youssef-atef-portfolio.vercel.app)
-- **Resume**: [Download CV (PDF)](https://youssef-atef-portfolio.vercel.app/Youssef%20Atef%20Frontend%20React%20Developer%20Cv-1.pdf)
+- **Resume**: [Download CV (PDF)](https://youssef-atef-portfolio.vercel.app/Youssef%20Atef%20React%20Frontend%20Developer%20CV.pdf)
 
 ---
 
